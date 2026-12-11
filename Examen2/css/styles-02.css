@@ -1,0 +1,59 @@
+/* =====================================
+   DESKTOP: > 992px
+   ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#teams {
+    width: 100%;
+    text-align: center;
+}
+
+#teams h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#teams-container {
+    width: 75%;
+    margin: 0 auto;
+}
+
+.team-list-card {
+    border-radius: 10px;
+    border: 1px solid black;
+    margin: 1rem;
+    padding: .5rem;
+
+    background-color: aqua;
+}
+
+button {
+    padding: 0 1rem;
+}
+
+.team-list-card p {
+    margin-bottom: .5rem;
+}
+
+/* =====================================
+   TABLET: <= 992px
+   ===================================== */
+
+@media screen and (max-width: 992px) {
+    #teams-container {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   MOBILE: <= 768px
+   ===================================== */
+
+@media screen and (max-width: 768px) {
+
+}

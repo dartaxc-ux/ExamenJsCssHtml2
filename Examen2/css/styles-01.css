@@ -1,0 +1,52 @@
+/* =====================================
+   DESKTOP: > 992px
+   ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#color-boxes {
+    width: 100%;
+    padding: 1rem;
+}
+
+#color-boxes h2 {
+    padding: 2rem;
+    text-align: center;
+}
+
+#color-boxes-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+#color-box {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 15px;
+    border: 1px solid black;
+}
+
+#color-box-buttons {
+    text-align: center;
+}
+
+/* =====================================
+   TABLET: <= 992px
+   ===================================== */
+
+@media screen and (max-width: 992px) {}
+
+/* =====================================
+   MOBILE: <= 768px
+   ===================================== */
+
+@media screen and (max-width: 768px) {}
